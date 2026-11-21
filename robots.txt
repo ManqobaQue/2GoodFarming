@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manqobaque.github.io/2GoodFarming/sitemap.xml
