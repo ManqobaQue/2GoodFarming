@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#245b38" />
+    <meta name="theme-color" content="#e6f0e8" />
     <meta
       name="description"
-      content="Images from public agricultural programmes and community growing initiatives in KwaZulu-Natal."
+      content="Placeholder photos of crops, livestock and farm landscapes for the 2GOOD Farming and Agriculture website."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://manqobaque.github.io/2GoodFarming/gallery.html" />
@@ -14,15 +14,19 @@
     <meta property="og:locale" content="en_ZA" />
     <meta property="og:site_name" content="2GOOD Farming &amp; Agriculture" />
     <meta property="og:title" content="Gallery | 2GOOD Farming &amp; Agriculture" />
-    <meta property="og:description" content="Illustrative farming, crop and livestock scenes from KwaZulu-Natal." />
+    <meta property="og:description" content="Placeholder crop, livestock and farm landscape photos." />
     <meta property="og:url" content="https://manqobaque.github.io/2GoodFarming/gallery.html" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://manqobaque.github.io/2GoodFarming/images/social-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="2GOOD Farming &amp; Agriculture: Growing with purpose. Ladysmith, KwaZulu-Natal." />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>Gallery | 2GOOD Farming &amp; Agriculture</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="site.css" />
@@ -31,168 +35,128 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a
-          class="brand"
-          href="index.html#home"
-          aria-label="2GOOD Farming and Agriculture home"
-        >
+        <a class="brand" href="index.html" aria-label="2GOOD Farming and Agriculture home">
           <span class="brand-mark" aria-hidden="true">2G</span>
-          <span class="brand-name"
-            >2GOOD FARMING<small>&amp; AGRICULTURE</small></span
-          >
+          <span class="brand-name">2GOOD FARMING<small>&amp; AGRICULTURE</small></span>
         </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-label="Open menu"
-          aria-expanded="false"
-          aria-controls="primary-nav"
-        >
-          ☰
-        </button>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">☰</button>
         <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
           <a href="index.html#about">About</a>
+          <a href="index.html#services">What we do</a>
           <a href="index.html#approach">Our approach</a>
           <a href="index.html#community">Community</a>
-          <a href="index.html#gallery" aria-current="page">Gallery</a>
-          <a href="index.html#company">Company</a>
-          <a class="nav-cta" href="contact.html"
-            >Contact us <span aria-hidden="true">↗</span></a
-          >
+          <a href="gallery.html" aria-current="page">Gallery</a>
+          <a class="nav-cta" href="contact.html">Contact us</a>
         </nav>
       </div>
     </header>
 
     <main id="main">
-      <section class="gallery-hero">
+      <section class="page-hero">
         <div class="container">
-          <div class="eyebrow">In pictures · KwaZulu-Natal</div>
+          <p class="hero-place">Gallery</p>
           <h1>Agriculture in action.</h1>
-          <p>
-            A visual snapshot of farming landscapes, crops and livestock.
-          </p>
+          <p>Farm landscapes, crops and livestock: the kind of work 2GOOD is rooted in.</p>
+          <img class="hero-land" src="landscape.svg" alt="" width="1600" height="600" />
         </div>
       </section>
 
       <div class="container">
-        <aside class="gallery-notice">
-          <div aria-hidden="true">ⓘ</div>
+        <aside class="notice">
           <div>
-            <strong>About these images</strong>
-            <p>
-              These illustrative stock photos are hosted by Unsplash. They show
-              general agricultural scenes and are not verified images of 2GOOD
-              projects, staff or facilities.
-            </p>
+            <strong>About these images.</strong>
+            This is a prototype. The photos are placeholders: some were found
+            online and some are stock photos from Unsplash. None show 2GOOD
+            projects, staff or facilities.
           </div>
         </aside>
 
-        <div class="gallery-page-grid">
-          <article class="gallery-page-card">
-            <img
-              src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-              alt="Sunrise over a cultivated field"
-              loading="lazy"
-              decoding="async"
-              width="1400"
-              height="933"
-            />
-            <div class="gallery-page-caption">
-              <span>Farming landscape</span>
+        <div class="gallery-grid">
+          <article class="photo-card">
+            <img src="images/cabbage-field.jpg" alt="Rows of cabbages with a white bakkie parked in the field" loading="lazy" decoding="async" width="600" height="750" style="object-position: 50% 40%" />
+            <div>
+              <span class="tag">Crops</span>
+              <h2>Cabbage harvest</h2>
+              <p>Workers check a cabbage crop from the back of a bakkie.</p>
+              <a href="images/cabbage-field.jpg" target="_blank" rel="noreferrer">Open full-size image ↗</a>
+            </div>
+          </article>
+          <article class="photo-card">
+            <img src="images/goats.jpg" alt="A large herd of goats grazing on open pasture" loading="lazy" decoding="async" width="1080" height="1350" style="object-position: 50% 62%" />
+            <div>
+              <span class="tag">Livestock</span>
+              <h2>Goats on pasture</h2>
+              <p>A mixed herd of goats grazing on open grassland.</p>
+              <a href="images/goats.jpg" target="_blank" rel="noreferrer">Open full-size image ↗</a>
+            </div>
+          </article>
+          <article class="photo-card">
+            <img src="images/cattle-pen.jpg" alt="A farmer in a wide-brimmed hat leaning on a cattle pen rail" loading="lazy" decoding="async" width="736" height="1104" style="object-position: 50% 72%" />
+            <div>
+              <span class="tag">Livestock</span>
+              <h2>At the cattle pens</h2>
+              <p>A farmer watches cattle in the pens under a shade tree.</p>
+              <a href="images/cattle-pen.jpg" target="_blank" rel="noreferrer">Open full-size image ↗</a>
+            </div>
+          </article>
+          <article class="photo-card">
+            <img src="images/cows.jpg" alt="A dairy herd grazing on green pasture" loading="lazy" decoding="async" width="736" height="981" style="object-position: 50% 60%" />
+            <div>
+              <span class="tag">Livestock</span>
+              <h2>Dairy herd</h2>
+              <p>Black-and-white dairy cows grazing in the late afternoon.</p>
+              <a href="images/cows.jpg" target="_blank" rel="noreferrer">Open full-size image ↗</a>
+            </div>
+          </article>
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sunrise over a cultivated field" loading="lazy" decoding="async" width="1200" height="800" />
+            <div>
+              <span class="tag">Farm landscape</span>
               <h2>Fields at sunrise</h2>
-              <p>
-                Warm morning light falls across a cultivated field and distant
-                hills.
-              </p>
-              <a
-                href="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-                target="_blank"
-                rel="noreferrer"
-                >View image on Unsplash ↗</a
-              >
+              <p>Warm morning light across a cultivated field and distant hills.</p>
+              <a href="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" target="_blank" rel="noreferrer">Open full-size image ↗</a>
             </div>
           </article>
-          <article class="gallery-page-card">
-            <img
-              src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-              alt="Golden morning light over green farmland"
-              loading="lazy"
-              decoding="async"
-              width="1400"
-              height="933"
-            />
-            <div class="gallery-page-caption">
-              <span>Rural landscape</span>
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Golden morning light over green farmland" loading="lazy" decoding="async" width="1200" height="800" />
+            <div>
+              <span class="tag">Rural landscape</span>
               <h2>Morning on the farm</h2>
-              <p>
-                A misty sunrise illuminates open land and trees.
-              </p>
-              <a
-                href="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-                target="_blank"
-                rel="noreferrer"
-                >View image on Unsplash ↗</a
-              >
+              <p>A misty sunrise over open land and trees.</p>
+              <a href="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" target="_blank" rel="noreferrer">Open full-size image ↗</a>
             </div>
           </article>
-          <article class="gallery-page-card">
-            <img
-              src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-              alt="Fresh vegetables and produce"
-              loading="lazy"
-              decoding="async"
-              width="1400"
-              height="933"
-            />
-            <div class="gallery-page-caption">
-              <span>Crops and produce</span>
-              <h2>Harvest and produce</h2>
-              <p>
-                A colorful selection of freshly harvested vegetables.
-              </p>
-              <a
-                href="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-                target="_blank"
-                rel="noreferrer"
-                >View image on Unsplash ↗</a
-              >
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Fresh vegetables and produce" loading="lazy" decoding="async" width="1200" height="800" />
+            <div>
+              <span class="tag">Crops and produce</span>
+              <h2>Harvest</h2>
+              <p>A colourful spread of freshly harvested vegetables.</p>
+              <a href="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" target="_blank" rel="noreferrer">Open full-size image ↗</a>
             </div>
           </article>
-          <article class="gallery-page-card">
-            <img
-              src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-              alt="Cattle grazing on a farm at sunset"
-              loading="lazy"
-              decoding="async"
-              width="1400"
-              height="933"
-            />
-            <div class="gallery-page-caption">
-              <span>Livestock farming</span>
-              <h2>Livestock at sunset</h2>
-              <p>
-                Cattle graze in the warm light of late afternoon.
-              </p>
-              <a
-                href="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&amp;fit=crop&amp;w=1400&amp;q=82"
-                target="_blank"
-                rel="noreferrer"
-                >View image on Unsplash ↗</a
-              >
+          <article class="photo-card">
+            <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cattle grazing on a farm at sunset" loading="lazy" decoding="async" width="1200" height="800" />
+            <div>
+              <span class="tag">Livestock</span>
+              <h2>Cattle at sunset</h2>
+              <p>Cattle grazing in the warm light of late afternoon.</p>
+              <a href="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" target="_blank" rel="noreferrer">Open full-size image ↗</a>
             </div>
           </article>
         </div>
       </div>
 
-      <section class="gallery-end">
-        <div class="container gallery-end-inner">
+      <section class="visit" aria-labelledby="visit-title">
+        <div class="container visit-inner">
           <div>
-            <h2>Learn more about 2GOOD.</h2>
-            <p>Read the company profile and public registration details.</p>
+            <h2 id="visit-title">Learn more about 2GOOD.</h2>
+            <p>Read about who we are and what we stand for.</p>
           </div>
-          <a class="button" href="index.html#company"
-            >View company profile <span aria-hidden="true">↗</span></a
-          >
+          <div class="visit-actions">
+            <a class="button button-primary" href="index.html#about">About 2GOOD</a>
+            <a class="button button-outline" href="contact.html">Contact us</a>
+          </div>
         </div>
       </section>
     </main>
@@ -201,52 +165,32 @@
       <div class="container">
         <div class="footer-main">
           <div>
-            <a class="brand footer-brand" href="index.html#home">
+            <a class="brand footer-brand" href="index.html">
               <span class="brand-mark" aria-hidden="true">2G</span>
-              <span class="brand-name"
-                >2GOOD FARMING<small>&amp; AGRICULTURE</small></span
-              >
+              <span class="brand-name">2GOOD FARMING<small>&amp; AGRICULTURE</small></span>
             </a>
-            <p class="footer-summary">
-              A registered agricultural enterprise based in Ladysmith,
-              KwaZulu-Natal, South Africa.
-            </p>
+            <p class="footer-summary">A registered agricultural enterprise based in Ladysmith, KwaZulu-Natal, South Africa.</p>
           </div>
           <div class="footer-links">
             <div class="footer-column">
               <strong>Explore</strong>
               <a href="index.html#about">About</a>
+              <a href="index.html#services">What we do</a>
               <a href="index.html#approach">Our approach</a>
               <a href="index.html#community">Community</a>
-              <a href="index.html#gallery">Gallery</a>
+              <a href="gallery.html">Gallery</a>
             </div>
             <div class="footer-column">
               <strong>Company</strong>
-              <a href="index.html#company">Company profile</a>
               <a href="contact.html">Contact us</a>
-              <a
-                href="https://b2bhint.com/en/company/za/2good-farming-and-agriculture--K2016318904"
-                target="_blank"
-                rel="noreferrer"
-                >Public company record ↗</a
-              >
+              <a href="https://b2bhint.com/en/company/za/2good-farming-and-agriculture--K2016318904" target="_blank" rel="noreferrer">Public company record ↗</a>
+              <a href="https://www.tenders-sa.org/tools/company-intelligence/2good-farming-agriculture" target="_blank" rel="noreferrer">Tenders SA profile ↗</a>
             </div>
           </div>
         </div>
         <div class="footer-bottom">
-          <span
-            >© <span data-current-year></span> 2GOOD Farming and
-            Agriculture</span
-          >
-          <span>
-            Illustrative stock photography from
-            <a
-              href="https://unsplash.com/"
-              target="_blank"
-              rel="noreferrer"
-              >Unsplash</a
-            >.
-          </span>
+          <span>© <span data-current-year></span> 2GOOD Farming and Agriculture</span>
+          <span>Company details from public records. Placeholder photos from online sources and <a href="https://unsplash.com/" target="_blank" rel="noreferrer">Unsplash</a>.</span>
         </div>
       </div>
     </footer>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <pattern id="rowsA" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+      <rect width="18" height="6" fill="#163d25" opacity=".18"/>
+    </pattern>
+    <pattern id="rowsB" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(7)">
+      <rect width="22" height="8" fill="#ffffff" opacity=".07"/>
+    </pattern>
+    <pattern id="furrows" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-3)">
+      <rect width="12" height="4" fill="#5e3b22" opacity=".35"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fff3b8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff3b8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farRidge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fbdb2"/>
+      <stop offset="1" stop-color="#b9cfbf"/>
+    </linearGradient>
+    <symbol id="maize" viewBox="0 0 60 140">
+      <path d="M30 140C29 100 31 60 30 10" stroke="#2f6b33" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M30 112C15 102 6 90 1 74 14 86 22 93 30 101Z" fill="#4c8c43"/>
+      <path d="M30 94C46 84 54 71 59 56 46 68 38 75 30 84Z" fill="#3f7d3b"/>
+      <path d="M30 72C18 62 11 49 9 34 18 47 24 53 30 61Z" fill="#4c8c43"/>
+      <path d="M30 54C40 45 46 35 48 22 40 32 35 38 30 45Z" fill="#3f7d3b"/>
+      <ellipse cx="37" cy="80" rx="5" ry="12" fill="#e6ca3a" transform="rotate(18 37 80)"/>
+      <path d="M30 10 24 1M30 10V0M30 10 36 2" stroke="#c9a24a" stroke-width="2.5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+
+  <circle cx="1030" cy="270" r="170" fill="url(#glow)"/>
+  <circle cx="1030" cy="270" r="62" fill="#f3d35a"/>
+
+  <g fill="#ffffff" opacity=".75">
+    <ellipse cx="380" cy="200" rx="90" ry="18"/>
+    <ellipse cx="430" cy="187" rx="50" ry="16"/>
+    <ellipse cx="1420" cy="190" rx="70" ry="14"/>
+    <ellipse cx="1455" cy="179" rx="38" ry="12"/>
+  </g>
+
+  <!-- Drakensberg escarpment: flat tops, steep notches -->
+  <path d="M0 330 120 300 180 252 300 246 338 280 420 270 470 222 620 216 660 260 760 250 820 290 900 280 960 236 1120 230 1160 270 1260 265 1320 300 1440 290 1500 250 1600 245V600H0Z" fill="url(#farRidge)"/>
+
+  <path d="M0 382C200 336 380 342 560 362 760 384 900 324 1100 334 1300 344 1450 372 1600 352V600H0Z" fill="#7fa98a"/>
+
+  <path d="M0 460C220 400 480 395 720 425 960 455 1180 395 1600 420V600H0Z" fill="#4f8a55"/>
+  <path d="M0 460C220 400 480 395 720 425 960 455 1180 395 1600 420V600H0Z" fill="url(#rowsA)"/>
+
+  <path d="M760 452C860 444 980 446 1070 452L1110 488C990 484 870 486 740 492Z" fill="#9b6b43"/>
+  <path d="M760 452C860 444 980 446 1070 452L1110 488C990 484 870 486 740 492Z" fill="url(#furrows)"/>
+
+  <!-- homestead and rondavel -->
+  <rect x="366" y="392" width="6" height="18" fill="#4a3324"/>
+  <circle cx="369" cy="380" r="17" fill="#2f6b3f"/>
+  <circle cx="361" cy="374" r="7" fill="#3f8250"/>
+  <rect x="392" y="388" width="44" height="24" fill="#f3ede1"/>
+  <path d="M386 391 414 371 442 391Z" fill="#a4472f"/>
+  <rect x="410" y="398" width="8" height="14" fill="#5b3a28"/>
+  <rect x="448" y="392" width="26" height="20" fill="#efe6d2"/>
+  <path d="M443 395 461 373 479 395Z" fill="#c79f52"/>
+
+  <!-- windmill water pump -->
+  <g stroke="#2e3a33" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M1226 420 1240 322 1254 420"/>
+    <path d="M1230 392H1250M1233 366H1247M1230 392 1247 366M1250 392 1233 366"/>
+    <path d="M1240 318 1270 314 1272 326 1244 322"/>
+  </g>
+  <g stroke="#2e3a33" stroke-width="2" stroke-linecap="round">
+    <path d="M1240 296V340M1218 318H1262M1224 302 1256 334M1256 302 1224 334M1231 298 1249 338M1249 298 1231 338M1220 309 1260 327M1260 309 1220 327"/>
+  </g>
+  <circle cx="1240" cy="318" r="4" fill="#2e3a33"/>
+
+  <path d="M0 530C260 478 560 482 860 510 1120 534 1340 486 1600 494V600H0Z" fill="#2f6b3f"/>
+  <path d="M0 530C260 478 560 482 860 510 1120 534 1340 486 1600 494V600H0Z" fill="url(#rowsB)"/>
+
+  <use href="#maize" x="1330" y="440" width="70" height="165"/>
+  <use href="#maize" x="1372" y="410" width="80" height="190"/>
+  <use href="#maize" x="1420" y="432" width="72" height="170"/>
+  <use href="#maize" x="1462" y="400" width="84" height="200"/>
+  <use href="#maize" x="1510" y="426" width="74" height="176"/>
+  <use href="#maize" x="1550" y="408" width="80" height="192"/>
+
+  <path d="M0 574C400 552 900 566 1600 546V600H0Z" fill="#245b38"/>
+</svg>
